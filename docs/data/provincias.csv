@@ -36750,3 +36750,260 @@ fecha,provincia,producto,media,n
 2026-11-30,Ávila,gasolina_95_e5,1.5364,71
 2026-11-30,Ávila,gasolina_98_e5,1.7356,34
 2026-11-30,Ávila,glp,1.189,3
+2026-12-02,Albacete,gasoleo_a,1.7237,153
+2026-12-02,Albacete,gasoleo_premium,1.8316,69
+2026-12-02,Albacete,gasolina_95_e5,1.4843,144
+2026-12-02,Albacete,gasolina_98_e5,1.6701,66
+2026-12-02,Albacete,glp,1.1494,7
+2026-12-02,Alicante,gasoleo_a,1.702,475
+2026-12-02,Alicante,gasoleo_premium,1.811,273
+2026-12-02,Alicante,gasolina_95_e5,1.499,472
+2026-12-02,Alicante,gasolina_98_e5,1.7037,255
+2026-12-02,Alicante,glp,1.1178,46
+2026-12-02,Almería,gasoleo_a,1.7044,231
+2026-12-02,Almería,gasoleo_premium,1.8226,120
+2026-12-02,Almería,gasolina_95_e5,1.4533,220
+2026-12-02,Almería,gasolina_98_e5,1.69,96
+2026-12-02,Almería,glp,1.1023,22
+2026-12-02,Araba/Álava,gasoleo_a,1.7247,72
+2026-12-02,Araba/Álava,gasoleo_premium,1.8212,36
+2026-12-02,Araba/Álava,gasolina_95_e5,1.4984,68
+2026-12-02,Araba/Álava,gasolina_98_e5,1.678,38
+2026-12-02,Araba/Álava,glp,1.1378,9
+2026-12-02,Asturias,gasoleo_a,1.7644,241
+2026-12-02,Asturias,gasoleo_premium,1.8462,150
+2026-12-02,Asturias,gasolina_95_e5,1.5418,226
+2026-12-02,Asturias,gasolina_98_e5,1.6936,141
+2026-12-02,Asturias,glp,1.217,23
+2026-12-02,Badajoz,gasoleo_a,1.7249,280
+2026-12-02,Badajoz,gasoleo_premium,1.8295,133
+2026-12-02,Badajoz,gasolina_95_e5,1.4786,245
+2026-12-02,Badajoz,gasolina_98_e5,1.7026,69
+2026-12-02,Badajoz,glp,1.1854,7
+2026-12-02,Balears (Illes),gasoleo_a,1.7867,215
+2026-12-02,Balears (Illes),gasoleo_premium,1.8783,101
+2026-12-02,Balears (Illes),gasolina_95_e5,1.5718,214
+2026-12-02,Balears (Illes),gasolina_98_e5,1.7162,125
+2026-12-02,Balears (Illes),glp,1.1665,20
+2026-12-02,Barcelona,gasoleo_a,1.6607,781
+2026-12-02,Barcelona,gasoleo_premium,1.7493,389
+2026-12-02,Barcelona,gasolina_95_e5,1.447,770
+2026-12-02,Barcelona,gasolina_98_e5,1.6753,434
+2026-12-02,Barcelona,glp,1.1474,88
+2026-12-02,Bizkaia,gasoleo_a,1.7164,130
+2026-12-02,Bizkaia,gasoleo_premium,1.746,46
+2026-12-02,Bizkaia,gasolina_95_e5,1.4758,128
+2026-12-02,Bizkaia,gasolina_98_e5,1.6705,68
+2026-12-02,Bizkaia,glp,1.2354,11
+2026-12-02,Burgos,gasoleo_a,1.7067,139
+2026-12-02,Burgos,gasoleo_premium,1.7798,78
+2026-12-02,Burgos,gasolina_95_e5,1.4788,135
+2026-12-02,Burgos,gasolina_98_e5,1.6966,57
+2026-12-02,Burgos,glp,1.1527,13
+2026-12-02,Cantabria,gasoleo_a,1.7242,167
+2026-12-02,Cantabria,gasoleo_premium,1.7829,78
+2026-12-02,Cantabria,gasolina_95_e5,1.4959,166
+2026-12-02,Cantabria,gasolina_98_e5,1.7088,85
+2026-12-02,Cantabria,glp,1.1759,29
+2026-12-02,Castellón / Castelló,gasoleo_a,1.6871,194
+2026-12-02,Castellón / Castelló,gasoleo_premium,1.8084,98
+2026-12-02,Castellón / Castelló,gasolina_95_e5,1.485,191
+2026-12-02,Castellón / Castelló,gasolina_98_e5,1.7118,76
+2026-12-02,Castellón / Castelló,glp,1.1862,10
+2026-12-02,Ceuta,gasoleo_a,1.6745,10
+2026-12-02,Ceuta,gasoleo_premium,1.729,4
+2026-12-02,Ceuta,gasolina_95_e5,1.4745,10
+2026-12-02,Ceuta,gasolina_98_e5,1.5021,8
+2026-12-02,Ciudad Real,gasoleo_a,1.7289,214
+2026-12-02,Ciudad Real,gasoleo_premium,1.8351,62
+2026-12-02,Ciudad Real,gasolina_95_e5,1.4581,194
+2026-12-02,Ciudad Real,gasolina_98_e5,1.6482,70
+2026-12-02,Ciudad Real,glp,1.1131,15
+2026-12-02,Coruña (A),gasoleo_a,1.7205,287
+2026-12-02,Coruña (A),gasoleo_premium,1.8053,167
+2026-12-02,Coruña (A),gasolina_95_e5,1.4714,284
+2026-12-02,Coruña (A),gasolina_98_e5,1.6884,170
+2026-12-02,Coruña (A),glp,1.0944,33
+2026-12-02,Cuenca,gasoleo_a,1.7137,118
+2026-12-02,Cuenca,gasoleo_premium,1.8396,56
+2026-12-02,Cuenca,gasolina_95_e5,1.4878,108
+2026-12-02,Cuenca,gasolina_98_e5,1.6709,39
+2026-12-02,Cuenca,glp,1.2053,6
+2026-12-02,Cáceres,gasoleo_a,1.7603,153
+2026-12-02,Cáceres,gasoleo_premium,1.8525,75
+2026-12-02,Cáceres,gasolina_95_e5,1.4918,141
+2026-12-02,Cáceres,gasolina_98_e5,1.6963,45
+2026-12-02,Cáceres,glp,1.1791,7
+2026-12-02,Cádiz,gasoleo_a,1.7093,292
+2026-12-02,Cádiz,gasoleo_premium,1.8004,177
+2026-12-02,Cádiz,gasolina_95_e5,1.4663,288
+2026-12-02,Cádiz,gasolina_98_e5,1.6514,118
+2026-12-02,Cádiz,glp,1.144,26
+2026-12-02,Córdoba,gasoleo_a,1.7516,209
+2026-12-02,Córdoba,gasoleo_premium,1.8376,102
+2026-12-02,Córdoba,gasolina_95_e5,1.476,204
+2026-12-02,Córdoba,gasolina_98_e5,1.6677,67
+2026-12-02,Córdoba,glp,1.1182,13
+2026-12-02,Gipuzkoa,gasoleo_a,1.7369,145
+2026-12-02,Gipuzkoa,gasoleo_premium,1.8221,79
+2026-12-02,Gipuzkoa,gasolina_95_e5,1.5028,131
+2026-12-02,Gipuzkoa,gasolina_98_e5,1.6991,77
+2026-12-02,Gipuzkoa,glp,1.1242,19
+2026-12-02,Girona,gasoleo_a,1.69,272
+2026-12-02,Girona,gasoleo_premium,1.8085,149
+2026-12-02,Girona,gasolina_95_e5,1.4484,262
+2026-12-02,Girona,gasolina_98_e5,1.6525,155
+2026-12-02,Girona,glp,1.1566,26
+2026-12-02,Granada,gasoleo_a,1.6987,286
+2026-12-02,Granada,gasoleo_premium,1.8054,172
+2026-12-02,Granada,gasolina_95_e5,1.4666,282
+2026-12-02,Granada,gasolina_98_e5,1.6616,150
+2026-12-02,Granada,glp,1.0808,23
+2026-12-02,Guadalajara,gasoleo_a,1.736,87
+2026-12-02,Guadalajara,gasoleo_premium,1.8126,43
+2026-12-02,Guadalajara,gasolina_95_e5,1.4835,86
+2026-12-02,Guadalajara,gasolina_98_e5,1.6833,44
+2026-12-02,Guadalajara,glp,1.0871,7
+2026-12-02,Huelva,gasoleo_a,1.7628,142
+2026-12-02,Huelva,gasoleo_premium,1.8545,64
+2026-12-02,Huelva,gasolina_95_e5,1.5326,137
+2026-12-02,Huelva,gasolina_98_e5,1.7325,48
+2026-12-02,Huelva,glp,1.135,7
+2026-12-02,Huesca,gasoleo_a,1.702,122
+2026-12-02,Huesca,gasoleo_premium,1.7997,57
+2026-12-02,Huesca,gasolina_95_e5,1.4753,112
+2026-12-02,Huesca,gasolina_98_e5,1.6449,52
+2026-12-02,Huesca,glp,1.239,3
+2026-12-02,Jaén,gasoleo_a,1.7493,210
+2026-12-02,Jaén,gasoleo_premium,1.8434,100
+2026-12-02,Jaén,gasolina_95_e5,1.4877,206
+2026-12-02,Jaén,gasolina_98_e5,1.6839,81
+2026-12-02,Jaén,glp,1.1209,15
+2026-12-02,León,gasoleo_a,1.714,165
+2026-12-02,León,gasoleo_premium,1.7948,112
+2026-12-02,León,gasolina_95_e5,1.4786,159
+2026-12-02,León,gasolina_98_e5,1.6597,94
+2026-12-02,León,glp,1.181,8
+2026-12-02,Lleida,gasoleo_a,1.6594,177
+2026-12-02,Lleida,gasoleo_premium,1.7669,77
+2026-12-02,Lleida,gasolina_95_e5,1.4215,162
+2026-12-02,Lleida,gasolina_98_e5,1.646,77
+2026-12-02,Lleida,glp,1.2133,6
+2026-12-02,Lugo,gasoleo_a,1.7687,129
+2026-12-02,Lugo,gasoleo_premium,1.8598,66
+2026-12-02,Lugo,gasolina_95_e5,1.4975,128
+2026-12-02,Lugo,gasolina_98_e5,1.66,60
+2026-12-02,Lugo,glp,1.1321,7
+2026-12-02,Madrid,gasoleo_a,1.7196,863
+2026-12-02,Madrid,gasoleo_premium,1.8,447
+2026-12-02,Madrid,gasolina_95_e5,1.4819,858
+2026-12-02,Madrid,gasolina_98_e5,1.691,414
+2026-12-02,Madrid,glp,1.136,136
+2026-12-02,Melilla,gasoleo_a,1.6868,9
+2026-12-02,Melilla,gasoleo_premium,1.727,8
+2026-12-02,Melilla,gasolina_95_e5,1.5873,9
+2026-12-02,Murcia,gasoleo_a,1.6852,461
+2026-12-02,Murcia,gasoleo_premium,1.7613,237
+2026-12-02,Murcia,gasolina_95_e5,1.462,439
+2026-12-02,Murcia,gasolina_98_e5,1.642,237
+2026-12-02,Murcia,glp,1.1,45
+2026-12-02,Málaga,gasoleo_a,1.7527,312
+2026-12-02,Málaga,gasoleo_premium,1.8484,212
+2026-12-02,Málaga,gasolina_95_e5,1.5278,309
+2026-12-02,Málaga,gasolina_98_e5,1.6927,167
+2026-12-02,Málaga,glp,1.1281,34
+2026-12-02,Navarra,gasoleo_a,1.6711,244
+2026-12-02,Navarra,gasoleo_premium,1.7941,100
+2026-12-02,Navarra,gasolina_95_e5,1.4358,220
+2026-12-02,Navarra,gasolina_98_e5,1.6713,62
+2026-12-02,Navarra,glp,1.1478,20
+2026-12-02,Ourense,gasoleo_a,1.7385,90
+2026-12-02,Ourense,gasoleo_premium,1.8233,57
+2026-12-02,Ourense,gasolina_95_e5,1.4771,90
+2026-12-02,Ourense,gasolina_98_e5,1.6748,63
+2026-12-02,Ourense,glp,1.2192,5
+2026-12-02,Palencia,gasoleo_a,1.7549,67
+2026-12-02,Palencia,gasoleo_premium,1.8449,45
+2026-12-02,Palencia,gasolina_95_e5,1.4859,65
+2026-12-02,Palencia,gasolina_98_e5,1.6594,38
+2026-12-02,Palencia,glp,1.193,4
+2026-12-02,Palmas (Las),gasoleo_a,1.6046,255
+2026-12-02,Palmas (Las),gasoleo_premium,1.7191,155
+2026-12-02,Palmas (Las),gasolina_95_e5,1.4188,255
+2026-12-02,Palmas (Las),gasolina_98_e5,1.5567,223
+2026-12-02,Palmas (Las),glp,0.9096,21
+2026-12-02,Pontevedra,gasoleo_a,1.7254,227
+2026-12-02,Pontevedra,gasoleo_premium,1.8304,142
+2026-12-02,Pontevedra,gasolina_95_e5,1.4779,225
+2026-12-02,Pontevedra,gasolina_98_e5,1.6592,136
+2026-12-02,Pontevedra,glp,1.1928,19
+2026-12-02,Rioja (La),gasoleo_a,1.6973,86
+2026-12-02,Rioja (La),gasoleo_premium,1.7991,40
+2026-12-02,Rioja (La),gasolina_95_e5,1.4586,82
+2026-12-02,Rioja (La),gasolina_98_e5,1.6572,37
+2026-12-02,Rioja (La),glp,1.199,5
+2026-12-02,Salamanca,gasoleo_a,1.7432,109
+2026-12-02,Salamanca,gasoleo_premium,1.8395,62
+2026-12-02,Salamanca,gasolina_95_e5,1.4707,105
+2026-12-02,Salamanca,gasolina_98_e5,1.6573,51
+2026-12-02,Salamanca,glp,1.1793,8
+2026-12-02,Santa Cruz De Tenerife,gasoleo_a,1.6728,242
+2026-12-02,Santa Cruz De Tenerife,gasoleo_premium,1.7806,131
+2026-12-02,Santa Cruz De Tenerife,gasolina_95_e5,1.4793,243
+2026-12-02,Santa Cruz De Tenerife,gasolina_98_e5,1.6033,228
+2026-12-02,Santa Cruz De Tenerife,glp,0.9086,10
+2026-12-02,Segovia,gasoleo_a,1.7109,76
+2026-12-02,Segovia,gasoleo_premium,1.7934,43
+2026-12-02,Segovia,gasolina_95_e5,1.4715,76
+2026-12-02,Segovia,gasolina_98_e5,1.6829,38
+2026-12-02,Segovia,glp,1.1348,4
+2026-12-02,Sevilla,gasoleo_a,1.726,441
+2026-12-02,Sevilla,gasoleo_premium,1.832,232
+2026-12-02,Sevilla,gasolina_95_e5,1.4894,435
+2026-12-02,Sevilla,gasolina_98_e5,1.7168,148
+2026-12-02,Sevilla,glp,1.133,37
+2026-12-02,Soria,gasoleo_a,1.6902,40
+2026-12-02,Soria,gasoleo_premium,1.7756,20
+2026-12-02,Soria,gasolina_95_e5,1.4542,41
+2026-12-02,Soria,gasolina_98_e5,1.6491,17
+2026-12-02,Soria,glp,1.1152,5
+2026-12-02,Tarragona,gasoleo_a,1.6684,226
+2026-12-02,Tarragona,gasoleo_premium,1.7774,119
+2026-12-02,Tarragona,gasolina_95_e5,1.4447,213
+2026-12-02,Tarragona,gasolina_98_e5,1.6399,122
+2026-12-02,Tarragona,glp,1.1367,27
+2026-12-02,Teruel,gasoleo_a,1.7249,67
+2026-12-02,Teruel,gasoleo_premium,1.8632,32
+2026-12-02,Teruel,gasolina_95_e5,1.4735,63
+2026-12-02,Teruel,gasolina_98_e5,1.6457,30
+2026-12-02,Teruel,glp,1.1795,4
+2026-12-02,Toledo,gasoleo_a,1.7288,243
+2026-12-02,Toledo,gasoleo_premium,1.8255,117
+2026-12-02,Toledo,gasolina_95_e5,1.476,240
+2026-12-02,Toledo,gasolina_98_e5,1.6907,119
+2026-12-02,Toledo,glp,1.111,29
+2026-12-02,Valencia / València,gasoleo_a,1.6711,635
+2026-12-02,Valencia / València,gasoleo_premium,1.7881,320
+2026-12-02,Valencia / València,gasolina_95_e5,1.4601,622
+2026-12-02,Valencia / València,gasolina_98_e5,1.7035,281
+2026-12-02,Valencia / València,glp,1.0922,51
+2026-12-02,Valladolid,gasoleo_a,1.703,150
+2026-12-02,Valladolid,gasoleo_premium,1.7919,76
+2026-12-02,Valladolid,gasolina_95_e5,1.4644,145
+2026-12-02,Valladolid,gasolina_98_e5,1.7167,70
+2026-12-02,Valladolid,glp,1.1966,16
+2026-12-02,Zamora,gasoleo_a,1.7096,88
+2026-12-02,Zamora,gasoleo_premium,1.82,51
+2026-12-02,Zamora,gasolina_95_e5,1.487,82
+2026-12-02,Zamora,gasolina_98_e5,1.6748,45
+2026-12-02,Zamora,glp,1.1852,5
+2026-12-02,Zaragoza,gasoleo_a,1.6923,231
+2026-12-02,Zaragoza,gasoleo_premium,1.7822,86
+2026-12-02,Zaragoza,gasolina_95_e5,1.4604,218
+2026-12-02,Zaragoza,gasolina_98_e5,1.6634,95
+2026-12-02,Zaragoza,glp,1.1557,11
+2026-12-02,Ávila,gasoleo_a,1.7465,72
+2026-12-02,Ávila,gasoleo_premium,1.8639,45
+2026-12-02,Ávila,gasolina_95_e5,1.5337,71
+2026-12-02,Ávila,gasolina_98_e5,1.7325,34
+2026-12-02,Ávila,glp,1.1857,3
